@@ -1,0 +1,23 @@
+generator client{
+    provider="prisma-client-js"
+}
+
+datasource db{
+    provider = "postgresql"
+}
+
+enum Status{
+    queued
+    processing
+    sent
+    failed
+}
+
+model Notifications{
+    id String @id @default(uuid())
+    recipient String
+    message String
+    status Status @default(queued)
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets (keep .env.example committed as the template)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs & runtime
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Prisma generated client (regenerate with `prisma generate`)
+generated/
+
+# Tooling caches
+.cache/
+.turbo/
+.eslintcache
+
+# AI agent skills synced by `prisma skills sync` on postinstall; regenerated on install
+.agents/
+.claude/
+.cursor/
+.devin/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+*.tmp

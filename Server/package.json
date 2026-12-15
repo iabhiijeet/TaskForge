@@ -1,0 +1,33 @@
+{
+  "name": "taskforge",
+  "version": "1.0.0",
+  "description": "Distributed messaging platform",
+  "homepage": "https://github.com/iabhiijeet/TaskForge#readme",
+  "bugs": {
+    "url": "https://github.com/iabhiijeet/TaskForge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iabhiijeet/TaskForge.git"
+  },
+  "author": "Abhijeet",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "prisma skills sync || exit 0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "prisma": "^7.10.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.10.1",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}
