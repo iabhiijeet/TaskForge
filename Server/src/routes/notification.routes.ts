@@ -1,11 +1,9 @@
-import express from "express"
-import { postNotificationHandler, getNotificationId } from "../controllers/notifications.controller";
-
-const app = express();
+import express from "express";
+import { postNotificationHandler, getNotificationById } from "../controllers/notifications.controller.js";
 
 const router = express.Router();
 
 router.post("/notifications", postNotificationHandler);
-router.get("/notifications/:id", getNotificationId);
+router.get("/notifications/:id", getNotificationById);
 
 export default router;
