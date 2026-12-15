@@ -17,8 +17,13 @@ export const postNotificationHandler = async(req: Request, res: Response) => {
 }
 
 export const getNotificationId = async(req: Request, res: Response) => {
+    const id = req.params.id;
+    if (typeof id !== "string") {
+        return res.status(400).json({ message: "Invalid notification id" });
+    }
+
     const data = await prisma.notifications.findUnique({
-        where:{id:req.params.id}
+        where:{id}
     })
 
     if(!data){
